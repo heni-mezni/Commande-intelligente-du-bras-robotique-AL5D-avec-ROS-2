@@ -39,3 +39,13 @@ L'environnement décrit dans le rapport est **Ubuntu 22.04** avec **ROS 2 Humble
 Le parcours du projet suit cinq étapes successives, de la capture de l'image par la Kinect v1 à la commande du bras dans Gazebo, chacune produisant un résultat exploité par l'étape suivante.
 <img width="1280" height="720" alt="P1" src="https://github.com/user-attachments/assets/2f99158f-736a-43a3-9975-ca92f3b35a8a" />
 Les images ci-dessous illustrent, étape par étape, les résultats obtenus tout au long du parcours du projet, de la capture initiale au mouvement du bras dans Gazebo.
+<img width="537" height="575" alt="hand-publisher2" src="https://github.com/user-attachments/assets/2d737375-9118-4b34-af29-6e5eb25dd3b7" />
+<img width="631" height="562" alt="mlp1" src="https://github.com/user-attachments/assets/bb89f135-b45c-4b5e-be8a-0043d08dfa55" />
+<img width="410" height="340" alt="mlp2" src="https://github.com/user-attachments/assets/ecf952e7-df63-4416-9788-072f91e9d69b" />
+<img width="642" height="578" alt="wrist" src="https://github.com/user-attachments/assets/457e09c3-d9d4-465e-9d9b-fd7c71d03a13" />
+<img width="1020" height="900" alt="gazebo" src="https://github.com/user-attachments/assets/48e42a17-a711-40c8-909e-7d33f99f7b8f" />
+
+
+
+
+
