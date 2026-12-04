@@ -20,3 +20,22 @@ Ce projet explore une interaction naturelle avec un bras robotique Lynxmotion AL
 | Description du robot | URDF, Xacro, meshes |
 | Commande et simulation | `ros2_control`, Gazebo, `ros_gz_bridge` |
 | Visualisation | RViz2, OpenCV |
+
+## Environnement
+L'environnement décrit dans le rapport est **Ubuntu 22.04** avec **ROS 2 Humble** et **Gazebo Ignition**. La partie perception avec le capteur physique requiert également une Kinect v1 compatible avec `libfreenect`. La simulation du bras peut être explorée indépendamment du capteur.
+
+## Paquets ROS 2
+
+| Paquet | Rôle |
+| --- | --- |
+| `kinect_publisher` | Publie les images RGB de la Kinect sur `/camera/rgb/image_raw`. |
+| `hand_publisher_test` | Détecte les repères de la main et publie `/hand_coordinates`. |
+| `fingers` | Enregistre les exemples, entraîne et évalue le modèle MLP. |
+| `mlp_predictor_test` | Prédit la classe du geste et publie `/mlp_prediction`. |
+| `gesture_angle_reactor` | Calcule et publie les angles et la distance pouce-index. |
+| `al5d_arm_ros2` | Décrit, simule et commande le bras AL5D et sa pince. |
+
+## Parcours du projet
+Le parcours du projet suit cinq étapes successives, de la capture de l'image par la Kinect v1 à la commande du bras dans Gazebo, chacune produisant un résultat exploité par l'étape suivante.
+<img width="1280" height="720" alt="P1" src="https://github.com/user-attachments/assets/2f99158f-736a-43a3-9975-ca92f3b35a8a" />
+
