@@ -1,21 +1,9 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/ROS_2-Humble-0969da?style=for-the-badge" alt="ROS 2 Humble" />
-  <img src="https://img.shields.io/badge/Kinect-v1-d1242f?style=for-the-badge" alt="Kinect v1" />
-  <img src="https://img.shields.io/badge/Gazebo-Ignition-0969da?style=for-the-badge" alt="Gazebo Ignition" />
-  <img src="https://img.shields.io/badge/MediaPipe-MLP-d1242f?style=for-the-badge" alt="MediaPipe MLP" />
-</p>
-
 # 🔷 Commande gestuelle du bras robotique AL5D avec ROS 2
 
 Ce projet explore une interaction naturelle avec un bras robotique Lynxmotion AL5D : les gestes de l'utilisateur sont capturés par une Kinect v1, interprétés par vision par ordinateur et apprentissage supervisé, puis traduits en commandes ROS 2. Le bras est décrit et commandé dans une simulation Gazebo, avec visualisation sous RViz2.
 
 <p align="center">
   <img width="400" height="320" alt="cc" src="https://github.com/user-attachments/assets/95079a09-2ae1-4a0b-a903-6e905dca2274" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/-%20-0969da?style=flat-square" width="45%" height="6" />
-  <img src="https://img.shields.io/badge/-%20-d1242f?style=flat-square" width="45%" height="6" />
 </p>
 
 ## 🔴 Fonctionnalités
@@ -66,19 +54,20 @@ Les images ci-dessous illustrent, étape par étape, les résultats obtenus tout
 
 <p align="center">
   <img width="380" height="330" alt="hand-publisher2" src="https://github.com/user-attachments/assets/2d737375-9118-4b34-af29-6e5eb25dd3b7" />
+</p>
+
+<p align="center">
   <img width="380" height="330" alt="mlp1" src="https://github.com/user-attachments/assets/bb89f135-b45c-4b5e-be8a-0043d08dfa55" />
 </p>
 
 <p align="center">
   <img width="380" height="330" alt="mlp2" src="https://github.com/user-attachments/assets/ecf952e7-df63-4416-9788-072f91e9d69b" />
+</p>
+
+<p align="center">
   <img width="380" height="330" alt="wrist" src="https://github.com/user-attachments/assets/457e09c3-d9d4-465e-9d9b-fd7c71d03a13" />
 </p>
 
 <p align="center">
   <img width="380" height="330" alt="gazebo" src="https://github.com/user-attachments/assets/48e42a17-a711-40c8-909e-7d33f99f7b8f" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/-%20-d1242f?style=flat-square" width="45%" height="6" />
-  <img src="https://img.shields.io/badge/-%20-0969da?style=flat-square" width="45%" height="6" />
 </p>
